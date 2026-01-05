@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单张团队成员介绍卡片</title>
+    <!-- 引入CSS文件 -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 单张团队成员介绍卡片 -->
+
+    <div class="single-member-card-container">
+        <div class="member-card" onclick="this.classList.toggle('flipped')">
+            <div class="card-inner">
+                <!-- 卡片正面：显示姓名和图片 -->
+                <div class="card-front">
+                    <img src="https://image2url.com/r2/bucket2/images/1767611336034-82a23123-9951-41dc-9242-9da7a76e2ae4.jpg" alt="成员头像" class="front-avatar">
+                    <h2 class="front-name">某某某</h2>
+                    <p class="card-hint">点击卡片查看详细信息</p>
+                </div>
+                <!-- 卡片背面：显示具体信息 -->
+                <div class="card-back">
+                    <h3 class="back-title">某某某</h3>
+                    <div class="back-info"><strong>角色：</strong>队长</div>
+                    <div class="back-info"><strong>部门：</strong>Wiki制作组</div>
+                    <div class="back-info"><strong>邮箱：</strong>moumoumou@example.com</div>
+                    <div class="back-description">
+                        负责团队整体协调和项目规划，拥有丰富的iGEM参赛经验。
+                        擅长项目管理、分子生物学实验和编程，具有较强的领导力和团队合作精神。
+                    </div>
+                    <div class="back-skills">
+                        <span class="back-skill-tag">wiki制作</span>
+                        <span class="back-skill-tag">分子生物学</span>
+                        <span class="back-skill-tag">Python编程</span>
+                        <span class="back-skill-tag">数据分析</span>
+                        <span class="back-skill-tag">演讲</span>
+                    </div>
+                    <div class="back-links">
+                        <a href="#" class="back-link">个人主页</a>
+                        <a href="#" class="back-link">GitHub</a>
+                        <a href="#" class="back-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
